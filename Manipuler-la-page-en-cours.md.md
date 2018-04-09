@@ -4,5 +4,7 @@ JavaScript dispose d'un ensemble d'objets, méthodes, etc. pour interagir avec l
 
 Ouvre le fichier `index.html` de ce repo, puis ouvre la console (F12), et saisis:
 
-    document.body.innerHTML = "J'ai remplacé tout le corps du document"
+```javascript
+document.body.innerHTML = "J'ai remplacé tout le corps du document"
+```
 
