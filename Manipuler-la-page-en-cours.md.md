@@ -93,4 +93,4 @@ Maintenant, les variables où on a stocké les retours de `getElementsByClassNam
 
     // Utiliser une boucle for..of pour modifier plusieurs éléments
     // Je mets tout sur une ligne, c'est mal mais c'est toléré dans la console
-    for(paragraph of coloredIn1stSection) paragraph.innerHTML = 'Contenu modifié'
+    for(paragraph of coloredIn1stSection) paragraph.innerHTML = 'Je viens de modifier le <strong>contenu</strong> du paragraphe.'
