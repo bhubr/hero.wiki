@@ -8,3 +8,8 @@ Ouvre le fichier `index.html` de ce repo, puis ouvre la console (F12), et saisis
 document.body.innerHTML = "J'ai remplacé tout le corps du document"
 ```
 
+Le résultat est radical : *tout* le contenu de la page est remplacé ! Mais comment ça marche ? Qu'est-ce que ce `document.body.innerHTML` ?
+
+Tu as déjà manipulé, sans le savoir, des variables globales prédéfinies par JS. Quand tu fais un `console.log()`, cela appelle la méthode `log` de l'objet `console`. Tu n'as pas eu besoin de définir `console`: que ce soit sous Node.js ou dans le navigateur, il t'est fourni par ce qu'on appelle *l'API du langage*.
+
+> L'API d'un langage est à distinguer du langage lui-même. C'est vrai pour JS comme pour les autres langages. Le langage c'est la syntaxe et toutes les constructions comme les fonctions, les boucles. L'API ou les API, ce sont des fonctionnalités fournies à côté du langage.
