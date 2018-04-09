@@ -58,3 +58,5 @@ On dispose de trois méthodes:
 * `getElementById()` pour trouver **un** élément via son attribut `id` (l'`id` devant être unique).
 * `getElementsByClassName()` pour trouver **des** éléments via leur attribut `class`.
 * `getElementsByTagName()` pour trouver **des** éléments via le nom de la balise.
+
+Note que le fait que la méthode renvoie **un** ou **des** éléments est indiqué par Element ou Element**s** dans son nom !
