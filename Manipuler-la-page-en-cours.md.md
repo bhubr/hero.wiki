@@ -74,13 +74,14 @@ Sinon, une fois qu'on a un élément comme `divMain` ci-dessus, on peut appeler 
 
 **Ouvre le fichier `dom-demos/elements.html`**, à la fois dans ton éditeur et dans le navigateur. Active la console de ce dernier ! Mets côte à côte ton éditeur et le navigateur pour mettre en relation le code et ce qu'il fait.
 
-### Un petit exercice
+### Exercice 1: récupérer des éléments
 
-En t'inspirant des exemples de code dans `elements.html`, ajoute du code à la fin pour:
+En t'inspirant des exemples de code dans `elements.html`, ajoute du code à la fin du fichier pour:
+
 * Récupérer dans une variable le titre `h2` de la div `#main`
-* Récupérer les éléments `code` dans tout le document
-* Récupérer les éléments `code` dans la div `#secondary`
-* Récupérer les éléments `code` dans la 2ème div `.doc-section`
+* Récupérer dans une variable les éléments `code` dans tout le document
+* Récupérer dans une variable les éléments `code` dans la div `#secondary`
+* Récupérer dans une variable les éléments `code` dans la 2ème div `.doc-section`
 
 ## Modifier un ou plusieurs éléments
 
@@ -105,3 +106,10 @@ Si tu veux modifier juste *un* élément d'une collection, tu peux donc le faire
 
     allParagraphs[1].innerHTML = '<em>Du texte en italique pour remplacer le 2ème paragraphe</em>'
 
+### Exercice 2: modifier un ou plusieurs éléments
+
+Retourne dans `elements.html`, ajoute du code à la fin du fichier pour:
+
+* Changer le contenu du titre `h2` de la div `#main` que tu as récupéré dans la section précédente
+* Changer le contenu des paragraphes stockés dans la `const coloredInSecondary`.
+* Changer le contenu du 2ème paragraphe de la div `#secondary`
