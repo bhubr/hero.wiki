@@ -42,3 +42,19 @@ Cela t'affiche l'élément correspondant au `body` ! On prend le premier enfant 
 C'est un peu fastidieux si on veut accéder au `body` fréquemment, et c'est pourquoi il y a un raccourci pour accéder au `body` directement via `document.body`:
 
     console.dir(document.body)
+
+## La propriété `innerHTML` des éléments
+
+*Chaque élément* découlant de `html` peut être trouvé via la hiérarchie de `children` illustrée ci-dessus. Et chacun de ces éléments a une propriété `innerHTML` qu'on peut lire, ou écrire:
+
+    console.dir(document.body.innerHTML)
+    document.body.innerHTML = '<h1>This is a title</h1>'
+
+## Trouver des éléments
+
+Pour ne pas écraser tout le `body`, on préfère en général ne manipuler qu'un élément dans la page. Comment accéder aux éléments d'une page, sans écrire des choses impossibles comme `document.children[0].children[1].children[2]` ?
+
+On dispose de trois méthodes:
+* `getElementById()`
+* `getElementsByClassName()`
+* `getElementsByTagName()`
