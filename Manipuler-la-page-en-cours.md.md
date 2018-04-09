@@ -13,3 +13,11 @@ Le résultat est radical : *tout* le contenu de la page est remplacé ! Mais com
 Tu as déjà manipulé, sans le savoir, des variables globales prédéfinies par JS. Quand tu fais un `console.log()`, cela appelle la méthode `log` de l'objet `console`. Tu n'as pas eu besoin de définir `console`: que ce soit sous Node.js ou dans le navigateur, il t'est fourni par ce qu'on appelle *l'API du langage*.
 
 > L'API d'un langage est à distinguer du langage lui-même. Le langage, c'est la syntaxe, toutes les constructions comme les fonctions, les boucles. L'API, ce sont des fonctionnalités fournies à côté du langage, qui viennent sous forme de fonctions, ou d'objets avec leurs méthodes.
+
+Dans le navigateur, JS peut manipuler la page web qui a été chargée par celui-ci. Cela se fait via **l'API DOM**. Celle-ci met à disposition des objets comme `window`, `document`, qui ont de nombreuses méthodes et propriétés.
+
+Essaie ceci dans la console:
+
+    console.dir(document)
+
+Tu dois voir s'afficher un objet que tu peux "déplier".
