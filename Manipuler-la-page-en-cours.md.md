@@ -28,3 +28,11 @@ Il y a *beaucoup* de propriétés ! Celles qui nous intéressent surtout sont `c
 
 À y réfléchir, cela reflète la structure d'une page:
 ![Structure d'une page HTML](http://eloquentjavascript.net/img/html-boxes.svg)
+
+L'élément `html` contient `head` et `body`, puis `body` contient à son tour des éléments, comme un titre `h1`, etc.
+
+> Cette structure est celle d'un arbre. La `racine` est l'élément `html`, dont on peut partir pour trouver tous les autres.
+
+Essaie ceci dans la console:
+
+    console.dir(document.children[0].children[1])
