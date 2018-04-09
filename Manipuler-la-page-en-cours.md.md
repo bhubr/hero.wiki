@@ -23,3 +23,5 @@ Essaie ceci dans la console:
 Tu dois voir s'afficher un objet que tu peux "déplier".
 
 ![console.dir(document) dans Chrome](https://github.com/bhubr/hero/blob/master/wiki-images/console-dir-document.png)
+
+Il y a *beaucoup* de propriétés ! Celles qui nous intéressent surtout sont `children` et `body`. Si tu examines `children`, cela ressemble à un tableau. Ici il n'y a qu'un élément à l'index 0: `html`. À nouveau, `html` a une propriété `children`.
