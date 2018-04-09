@@ -21,3 +21,5 @@ Essaie ceci dans la console:
     console.dir(document)
 
 Tu dois voir s'afficher un objet que tu peux "déplier".
+
+![console.dir(document) dans Chrome](https://github.com/bhubr/hero/blob/master/wiki-images/console-dir-document.png)
