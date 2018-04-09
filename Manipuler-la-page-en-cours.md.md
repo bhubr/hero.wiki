@@ -55,6 +55,6 @@ C'est un peu fastidieux si on veut accéder au `body` fréquemment, et c'est pou
 Pour ne pas écraser tout le `body`, on préfère en général ne manipuler qu'un élément dans la page. Comment accéder aux éléments d'une page, sans écrire des choses impossibles comme `document.children[0].children[1].children[2]` ?
 
 On dispose de trois méthodes:
-* `getElementById()`
-* `getElementsByClassName()`
-* `getElementsByTagName()`
+* `getElementById()` pour trouver **un** élément via son attribut `id` (l'`id` devant être unique).
+* `getElementsByClassName()` pour trouver **des** éléments via leur attribut `class`.
+* `getElementsByTagName()` pour trouver **des** éléments via le nom de la balise.
