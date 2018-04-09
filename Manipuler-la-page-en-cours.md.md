@@ -36,3 +36,9 @@ L'élément `html` contient `head` et `body`, puis `body` contient à son tour d
 Essaie ceci dans la console:
 
     console.dir(document.children[0].children[1])
+
+Cela t'affiche l'élément correspondant au `body` ! On prend le premier enfant (index 0) du document pour obtenir `html`, puis le deuxième enfant (index 1) de ce dernier pour obtenir le `body`.
+
+C'est un peu fastidieux si on veut accéder au `body` fréquemment, et c'est pourquoi il y a un raccourci pour accéder au `body` directement via `document.body`:
+
+    console.dir(document.body)
