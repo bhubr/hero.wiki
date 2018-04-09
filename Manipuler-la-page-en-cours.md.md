@@ -94,3 +94,14 @@ Maintenant, les variables où on a stocké les retours de `getElementsByClassNam
     // Utiliser une boucle for..of pour modifier plusieurs éléments
     // Je mets tout sur une ligne, c'est mal mais c'est toléré dans la console
     for(paragraph of coloredIn1stSection) paragraph.innerHTML = 'Je viens de modifier le <strong>contenu</strong> du paragraphe.'
+
+Ensuite tu peux faire la même chose avec une boucle for:
+
+    // Utiliser une boucle for..of pour modifier plusieurs éléments
+    // Je mets tout sur une ligne, c'est mal mais c'est toléré dans la console
+    for(let i=0;i<allParagraphs.length;i++) allParagraphs[i].innerHTML = `Paragraphe à l'index ${i} écrasé !`
+
+Si tu veux modifier juste *un* élément d'une collection, tu peux donc le faire via son indice dans le tableau:
+
+    allParagraphs[1].innerHTML = '<em>Du texte en italique pour remplacer le 2ème paragraphe</em>'
+
