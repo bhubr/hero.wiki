@@ -73,3 +73,24 @@ Sinon, une fois qu'on a un élément comme `divMain` ci-dessus, on peut appeler 
     const paragraphsInMain = divMain.getElementsByTagName('p')
 
 **Ouvre le fichier `dom-demos/elements.html`**, à la fois dans ton éditeur et dans le navigateur. Active la console de ce dernier ! Mets côte à côte ton éditeur et le navigateur pour mettre en relation le code et ce qu'il fait.
+
+### Un petit exercice
+
+En t'inspirant des exemples de code dans `elements.html`, ajoute du code à la fin pour:
+* Récupérer dans une variable le titre `h2` de la div `#main`
+* Récupérer les éléments `code` dans tout le document
+* Récupérer les éléments `code` dans la div `#secondary`
+* Récupérer les éléments `code` dans la 2ème div `.doc-section`
+
+## Modifier un ou plusieurs éléments
+
+Toujours avec `elements.html` : **dans la console**, essaie de modifier le contenu des éléments. Cet exemple modifie le `innerHTML` d'un élément:
+
+    // Un seul élément
+    divSecondary.innerHTML = '<h1>I am the king of HTML</h1>'
+
+Maintenant, les variables où on a stocké les retours de `getElementsByClassName()` ou `getElementsByTagName()` ne contiennent pas *un* élément mais une *collection* d'éléments... À peu de choses près, cela ressemble à un tableau, et donc, on peut faire des boucles dessus:
+
+    // Utiliser une boucle for..of pour modifier plusieurs éléments
+    // Je mets tout sur une ligne, c'est mal mais c'est toléré dans la console
+    for(paragraph of coloredIn1stSection) paragraph.innerHTML = 'Contenu modifié'
