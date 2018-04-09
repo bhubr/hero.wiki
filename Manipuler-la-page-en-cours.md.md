@@ -113,3 +113,7 @@ Retourne dans `elements.html`, ajoute du code à la fin du fichier pour:
 * Changer le contenu du titre `h2` de la div `#main` que tu as récupéré dans la section précédente
 * Changer le contenu des paragraphes stockés dans la `const coloredInSecondary`.
 * Changer le contenu du 2ème paragraphe de la div `#secondary`
+
+## Insérer du contenu plus complexe
+
+Jusqu'ici on a modifié les éléments avec du contenu relativement simple. On va passer à la vitesse supérieure et insérer du contenu plus élaboré.
