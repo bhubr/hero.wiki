@@ -68,3 +68,6 @@ Ces méthodes peuvent être appelées directement sur `document`:
     const paragraphs = document.getElementsByTagName('p')
 
 Sinon, une fois qu'on a un élément comme `divMain` ci-dessus, on peut appeler les méthodes `getElementsByClassName` et `getElementsByTagName`. En ce qui concerne `getElementById` on l'appelle plutôt directement sur `document` car il y a forcément *un seul* élément avec un certain `id` dans la page.
+
+    const rowsInMain = divMain.getElementsByClassName('row')
+    const paragraphsInMain = divMain.getElementsByTagName('p')
