@@ -71,3 +71,5 @@ Sinon, une fois qu'on a un élément comme `divMain` ci-dessus, on peut appeler 
 
     const rowsInMain = divMain.getElementsByClassName('row')
     const paragraphsInMain = divMain.getElementsByTagName('p')
+
+**Ouvre le fichier `dom-demos/elements.html`, à la fois dans ton éditeur et dans le navigateur. Active la console de ce dernier ! Mets côte à côte ton éditeur et le navigateur pour mettre en relation le code et ce qu'il fait.
